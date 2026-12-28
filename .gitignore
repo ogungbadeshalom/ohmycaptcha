@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.log
+ohmy.env
+.pytest_cache/
